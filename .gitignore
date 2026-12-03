@@ -1,0 +1,5 @@
+# Keep organization-specific settings and provisioning logs out of source control.
+ADUserProvisioning.config.json
+UserProvisioningGUI.config.json
+logs/
+*.log
